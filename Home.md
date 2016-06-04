@@ -1,0 +1,2 @@
+Welcome to my c programming project. Hope that this will help you as least minimum. For finding me at facebook just [Go here ](https://www.facebook.com/arifulislammmc007); I am also available in email at arifsofg@gmail.com 
+If you have any kind of question regarding this codes you can feel free to ask any kind of question
